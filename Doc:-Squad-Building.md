@@ -3,7 +3,7 @@ This page will present all possibilities on list building using MOD_NAME_HERE.
 List building tools all reside on the bigger sidetray. You may either use the Squad Builder or Collection, both of which appear after pressing appropriate button. You can press the None button to reset it.
 
 ### Using the Squad Builder
-This is the reccomended way to build lists. After trying it few times, it should take under a minute to get your squads on. Lists can be imported from [Geordanr builder](geordanr.github.io/xwing) or [X-Wing co.uk builder](xwing-builder.co.uk/build). No login required on either site to export stuff to TTS, but after you log in you can save lists permanently.
+This is the reccomended way to build lists. After trying it few times, it should take under a minute to get your squads on. Lists can be imported from [Geordanr builder](geordanr.github.io/xwing) (also known as Yet Another Squadron Builder) or [X-Wing co.uk builder](xwing-builder.co.uk/build). No login required on either site to export stuff to TTS, but after you log in you can save lists permanently.
 
 1. Press the Squad Builder button.
 2. Press the Initialize button.
