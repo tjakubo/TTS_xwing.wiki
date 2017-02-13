@@ -16,7 +16,7 @@ This is the reccomended way to build lists. After trying it few times, it should
 6. Click somewhere on the table or empty space to close the context menu and click the "Spawn Me" button.  
 6.1. [sometimes] If your list was lil bit too long for a note description (400 character limit), the "Spawn Me" note will highlight and tell you how to proceed with it, also "Parse notebook" button will appear. If that was not the case, skip to step 7.  
 6.2. In above case, click the "Notebook" button at the top, then "Spawn Me" tab in it, select everyting inside, delete it and paste your list there. If you can't paste inside or it looks empty, close the notebook and open it again.  
-6.3. Close the notebook and click "Parse notebook" button".
+6.3. Close the notebook and click "Parse notebook" button.
 7. [sometimes] If you have pilots that share name between ships in your list, they will appear as cards with "Choose" button under each. Click "Choose" under the ones you want until there's no more choices.
 8. Building should be finished! "Spawn Me" note should say "Success" at the end. If there were any errors (in chat, on the "Spawn Me" note, on other notes that appeared), report it to us for fixing (see [[Feedback]]).
 9. Grab your ships and cards from the inset part, dials and refcards from the left part and delete the "Spawn Me" note manually. You're good to go.
