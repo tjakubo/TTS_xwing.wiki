@@ -12,7 +12,7 @@ This is the reccomended way to build lists. After trying it few times, it should
  * [X-Wing co.uk builder, build mode](xwing-builder.co.uk/build): Press "Forum or email" button, then either "Plain text" or "Plain text (brief)" and finally click the "Copy to clipboard" button or select all text and copy it ([pic1](), [pic2]()).
  * [X-Wing co.uk builder, browse mode](xwing-builder.co.uk/build): Select all the text from the first pilot to last item point cost and copy it ([pic]()).
 4. Right click the "Spawn Me" notecard that appeared ([pic]()).
-5. Click into the lowest textbox (empty by default) and paste into it ([pic]()).
+5. Click into the lowest textbox (empty by default, should have dimmed "Description" label) and paste into it ([pic]()).
 6. Click somewhere on the table or empty space to close the context menu and click the "Spawn Me" button.  
 6.1. [sometimes] If your list was lil bit too long for a note description (400 character limit), the "Spawn Me" note will highlight and tell you how to proceed with it, also "Parse notebook" button will appear. If that was not the case, skip to step 7.  
 6.2. In above case, click the "Notebook" button at the top, then "Spawn Me" tab in it, select everyting inside, delete it and paste your list there. If you can't paste inside or it looks empty, close the notebook and open it again.  
