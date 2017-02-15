@@ -12,7 +12,7 @@ If there's something like an old version of card included (before errata or some
 Getting us something like a corrected card version in TTS while at it revives kittens killed during inevitable Steam forums bug reports. 
 
 ### FEEDBACK (positive/negative/other impressions)
-You're free to contact us wherever you like, [[Slack group]], [Steam forums/comments](LINK_TO_TABLE), [Steam messages](http://steamcommunity.com/id/dzikakulka/), [Reddit messages](https://www.reddit.com/user/dzikakulka), email even. 
+You're free to contact us wherever you like, [[Slack group]], [Steam forums/comments](http://steamcommunity.com/sharedfiles/filedetails/?id=862644552), [Steam messages](http://steamcommunity.com/id/dzikakulka/), [Reddit messages](https://www.reddit.com/user/dzikakulka), email even. 
 
 ### SUGGESTIONS
 If it's a general suggestion, follow the FEEDBACK instructions (any kind of message will do).  
