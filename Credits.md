@@ -1,7 +1,7 @@
-**Scripts, table layout, wiki** - dzikakulka/tjakubo2  
+**Scripts, table layout, wiki** - dzikakulka aka tjakubo2  
 **Major help, testing, guides, more** - WeavShow  
 **Table layout, major help** - Korean Templar  
-**Former scripting, design** - Flolania, Hera Vertigo/jstek  
+**Former scripting, design** - Flolania, Hera Vertigo aka jstek  
 [**Armada mod**](http://steamcommunity.com/sharedfiles/filedetails/?id=713586082)**,** [**HotAC mod w/AI**](http://steamcommunity.com/sharedfiles/filedetails/?id=670389846) **(inspiration :) )** - Valadian  
 [**Complete Collection**](https://steamcommunity.com/sharedfiles/filedetails/?id=415295765) **(models, decks)** - Col. Jack O'Neil and many other contributors  
 **Content creators** - WeavShow, Skeleton Puns, Eythau, hacofriedchicken  
