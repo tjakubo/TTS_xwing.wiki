@@ -2,6 +2,12 @@ This changelog is per-commit and mostly for myself.
 
 See release notes for [each release](https://github.com/tjakubo2/TTS_xwing/releases). Most important changes will be on in-game sidebar too.  
 ___
+[16/02/17, d675049](https://github.com/tjakubo2/TTS_xwing/commit/d67504908baf925f6f9689bd029e79a9197a564e)  
+Fixed potential null index in RestoreDial, checked each set for move that doesn't have to be there  
+!! RestoreDial and RestoreActive both do same thing differently  
+!! Not even close to enough nil index assertions in whole DialModule
+?? Save state restore for dial sets look error-prone (fix, ditch?)  
+___
 [14/02/17, 0edb0c6](https://github.com/tjakubo2/TTS_xwing/commit/0edb0c60bb905bacfe5175deeada77e691c6f629)  
 Tokens keep relative rotation to ship on move  
 Only second element of rotation carries over, rotation angles are extrinsic in TTS so it's fine
