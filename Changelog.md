@@ -2,6 +2,9 @@ This changelog is per-commit and mostly for myself.
 
 See release notes for [each release](https://github.com/tjakubo2/TTS_xwing/releases). Most important changes will be on in-game sidebar too.  
 ___
+16/02/17, [d1aa059](https://github.com/tjakubo2/TTS_xwing/commit/d1aa0596d0ffd570dbb2504d4eb141eafad52222), [d632187](https://github.com/tjakubo2/TTS_xwing/commit/d632187851aa2e2fda63b492ade219dac889fa46)  
+Replaced replaceChar function with string.gsub  
+___
 [16/02/17, d675049](https://github.com/tjakubo2/TTS_xwing/commit/d67504908baf925f6f9689bd029e79a9197a564e)  
 Fixed potential null index in RestoreDial, checked each set for move that doesn't have to be there  
 !! RestoreDial and RestoreActive both do same thing differently  
