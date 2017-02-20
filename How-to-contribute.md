@@ -24,7 +24,7 @@ If you have something, just contact us in any way and I'll make sure to get back
 
 If you want to work on a ship model, below you can find resources and tips that should make your life easier and your content quality higher.
 
-## Resources:  
+#### Resources:  
 1. Small base & peg model: https://drive.google.com/open?id=0B5NQRbuc_G9gckl2bzRjY2RyY3c  
 2. Large base & peg model: https://drive.google.com/open?id=0B5NQRbuc_G9gZUlCY1VaZTZBOHc  
 3. Faction colors template: https://drive.google.com/open?id=0B5NQRbuc_G9gMWpDTDRuc1VEdU0
@@ -37,7 +37,7 @@ Notes on above:
  * Strange Eons has X-Wing plugin that makes it incredibly easy to use. You should figure it out (ask if can't).
  * Please make sure arc lines point at the corner of the inset part of the base.
 
-## Guidelines to make stuff work in TTS:
+#### Guidelines to make stuff work in TTS:
  * [How to import a custom model in TTS](http://berserk-games.com/knowledgebase/custom-models/)
  * You can have your ship divided into submeshes when exporting, it should work fine
  * TRIANGULATE FACES before export or it won't work
