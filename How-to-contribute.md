@@ -36,12 +36,10 @@ Notes on above:
  * Everything aside from ship and "cardboard" part of base (inset rectangle on top side) should be textured with appropriate faction color.
  * Strange Eons has X-Wing plugin that makes it incredibly easy to use. You should figure it out (ask if can't).
  * Please make sure arc lines point at the corner of the inset part of the base.
-
-#### Guidelines to make stuff work in TTS:
- * [How to import a custom model in TTS](http://berserk-games.com/knowledgebase/custom-models/)
+ * [How to import a custom model in TTS.](http://berserk-games.com/knowledgebase/custom-models/)
  * You can have your ship divided into submeshes when exporting, it should work fine
- * TRIANGULATE FACES before export or it won't work
- * TTS renders only one side of each face so make sure normals are pointing out
+ * TRIANGULATE FACES before export or it won't work.
+ * TTS renders only one side of each face so make sure normals are pointing out.
  * For testing, leave collider field in TTS empty. We have standard colliders for large/small base ships anyway.
 
 ### Donations
