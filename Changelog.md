@@ -2,6 +2,17 @@ This changelog is per-commit and mostly for myself.
 
 See release notes for [each release](https://github.com/tjakubo2/TTS_xwing/releases). Most important changes will be on in-game sidebar too.  
 ___
+02/04/17, [0e054c3](https://github.com/tjakubo2/TTS_xwing/commit/0e054c39d3cf9862bba61d3ee5572321a695cd49)  
+Extra Illicit tokens spawned almost identically like Extra Munitions  
+___
+28/03/17, [4b0a6f9](https://github.com/tjakubo2/TTS_xwing/commit/4b0a6f94307b85197a9d18c1c26997c5bbdefcd2)  
+Typo fixing for list spawner - pilot/card names getting into processing (from snippet) are passed through  
+Change list is case sensitive and can be used to correct casing  
+___
+20/02/17, [dd393cd](https://github.com/tjakubo2/TTS_xwing/commit/dd393cd9aa92132bcec5903ec0122f93753b8c15)  
+Exception for talon roll so it returns part of a turn move (not including +90deg at the end)  
+!! Turn move deducted with a dumb substring  
+___
 16/02/17, [d1aa059](https://github.com/tjakubo2/TTS_xwing/commit/d1aa0596d0ffd570dbb2504d4eb141eafad52222), [d632187](https://github.com/tjakubo2/TTS_xwing/commit/d632187851aa2e2fda63b492ade219dac889fa46)  
 Replaced replaceChar function with string.gsub  
 ___
