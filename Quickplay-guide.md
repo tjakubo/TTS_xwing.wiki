@@ -1,6 +1,6 @@
 This guide is intended to lead you step-by-step from no TTS knowledge to finishing an X-Wing TMG game on TTS alone (singleplayer). If you have that figured out, you can follow the [[Setting up a multiplayer game]] or [[Joining a multiplayer game]] mini-tutorials to face off against someone else!
 
-#The Guide:
+# The Guide:
 
 PREAMBLE: **DO NOT USE REWIND BUTTON IN TTS IF YOU PLAY X-WING**  
 This is the arrow in top left, or what happens if you click Ctrl+Z by default.  
