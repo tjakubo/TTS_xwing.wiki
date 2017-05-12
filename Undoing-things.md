@@ -1,4 +1,4 @@
-Because rewind button is officially banned and save-load is not a great solution (details at [[Save & Load Basics]]), undoing bad things may seem tricky. But it's not. Once you get the hang of TTS controls and how X-Wing works there, nothing should take you more than like 30 seconds to fix. Here's tips on that.  
+Because **rewind button is officially banned** and save-load is not a great solution (details at [[Save & Load Basics]]), undoing bad things may seem tricky. But it's not. Once you get the hang of TTS controls and how X-Wing works there, nothing should take you more than like 30 seconds to fix. Here's tips on that.  
 You need to know what "performing commands" means, see [[Doc: Commands]].
 
 ### My ship is not where it should be!
