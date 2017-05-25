@@ -30,6 +30,6 @@ It provides:
 - Custom tools to minimize tedious parts of the game (list building, range measurements etc).
 - Movement automation so you don't have to fiddle with templates most of the time + overlap (bump) support.
 - Dial assignment and usage automation so you can do as much as you can through simple button clicks.
-- Wide array of automated actions avaialable through [[Commands|Doc: Commands]].
+- Wide array of automated actions available through [[Commands|Doc: Commands]].
 - Everything laid out and organized so you can start playing right away!.
 

@@ -17,21 +17,23 @@ If there's a way to mitigate an issue, it will be listed here too.
  * **I can see buttons on things that shouldn't have any** or a **button didn't disappear** when it should have.
    * This is a weird visual bug going on forever. Host never has these issue so probably network sync going wrong. Re-joining the table fixes it 99% of the time. Usually you'll be fine just ignoring these though. If the host can see them too, send [[Feedback]].
 
- * **I can see weird very small floating things**, can't be interacted with, they maybe look like dial stacks?
-   * Another visual bug going on with infinite bags. Their "inside preview" feature is completely broken with bags we use for dials. Harmless and pretty much zero impact on comfort though. Rejoin can change their position if you REALLY hate them.
+ * ~~**I can see weird very small floating things**, can't be interacted with, they maybe look like dial stacks?~~
+   * ~~Another visual bug going on with infinite bags. Their "inside preview" feature is completely broken with bags we use for dials. Harmless and pretty much zero impact on comfort though. Rejoin can change their position if you REALLY hate them.~~
+   * (fixed in TTS v9.2)
 
  * **My loading is stuck!**
    * Leave, re-join. If it happens often, may be connection issues. If it happens to others too, send [[Feedback]].
 
 ## II. Table (this mod) issues
 
- * **Some movement templates seem weird**, not symmetrical when flipped and placed on same one.
-   * They are indeed slightly crooked in the case of speed 3 banks and turns templates. I wouldn't reccomend using them to move, that's what automated movement commands are for (their movement is based on [this article data](https://teamcovenant.com/general/the-road-to-4-6-0-and-better-firing-arcs)). Straight and all low-speed templates are OK (so bombs, rolls etc are safe). I'm working on new templates models/textures but it's low priority.
+ * ~~**Some movement templates seem weird**, not symmetrical when flipped and placed on same one.~~
+   * ~~They are indeed slightly crooked in the case of speed 3 banks and turns templates. I wouldn't reccomend using them to move, that's what automated movement commands are for (their movement is based on [this article data](https://teamcovenant.com/general/the-road-to-4-6-0-and-better-firing-arcs)). Straight and all low-speed templates are OK (so bombs, rolls etc are safe). I'm working on new templates models/textures but it's low priority.~~
+   * Fixed in v1.1
 
- * **I made a move using a command and it looks different from what a template would designate!**
+ * ~~**I made a move using a command and it looks different from what a template would designate!**~~
    * Issue above this one.
 
- * **When I have two ships touching parralel sides and perform identical straight/turn manuever, they bump each other.**
+ * **When I have two ships touching parallel sides and perform identical straight/turn manuever, they bump each other.**
    * Collision calculation is not micrometer-perfect, just do as the rules instruct, adjust ships position manually if needed, treat as not touching. 
 
  * **Range ruler on the auxiliary arc of Firespray-31 models seems wrong, inset.**

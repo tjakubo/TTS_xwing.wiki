@@ -17,6 +17,5 @@ Games are joined either directly (not covered here) or through server browser.
 **Play!**
 
 ## III. Unusual things
- * If you have high latency, manual moving can be difficult see [[Manual movement tips]].
  * If your opponent leaves all of a sudden, you can type in "/msg \<his nick\> \<message\>" in GLOBAL chat to contact him. If he left the game (perhaps crashed), you'll be notified that there's no such user. If he has spaces in nick, omit them in <his nick> part.
  * If there are weird buttons lingering, things not loading, dots instead of models, LEAVE AND REJOIN FIRST. Nothing will happen to your stuff. See [[Known issues]] to check what's screwed up what we can't fix.

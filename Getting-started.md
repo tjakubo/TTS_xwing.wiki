@@ -10,4 +10,4 @@ To start out playing, we need a few prerequisites:
   * You should also check out other games there. There's loads of amazing stuff if X-Wing doesn't work out for you.  
   * You should familiarize yourself with [[Feedback]] page to know where to look for help. Hint: Steam forums suck.  
 3. You'll need like an hour to do this. Two if you're really going from zero experience with anything.  
-4. Get on with the [[Quickplay guide]]!
+4. Get on with the [[Quickplay guide]] or [[Video tutorial]]!

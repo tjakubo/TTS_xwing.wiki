@@ -23,5 +23,18 @@ This is the reccomended way to build lists. After trying it few times, it should
 10. Grab your ships and cards from the inset part, dials and refcards from the left part and delete the "Spawn Me" note manually. You're good to go ([pic](http://imgur.com/RVnB50P)).
 11. [optional] Select all your game pieces, right click something and click Save Object if you want to reuse this list later. Details of what you can and can't use that functionality for can be found at [[Saving items]] page.
 
+### Item Browser option
+This is the recommended option if you just want some game pieces (and you know which exactly, at least their names). It is possible to spawn whole lists using it, it's just usually online squad builders are much more convenient.  
+
+1. Press the Item Browser button on the squad building tray.  
+2. Press Initialize on the bag.  
+3. Right click the notecard and type in search words **separated by newlines**.  
+ - Any ship/upgrade that include search word will be listed (even if search word is in the middle of its name)  
+ - If you want to search by acronyms, list all letters in uppercase (APT will find Advanced Proton Torpedoes etc).  
+4. Click away, closing the right click menu.  
+5. Ships/upgrades that contained search words in their names will appear on button list.  
+6. Click on ships/upgrades to spawn them.  
+7. You can take stuff away and use it at any point.
+
 ### Collection option
 Simply click the Collection button and browse for what you need. All items are sorted and named. Bags/decks will disappear when you click None or List Builder buttons, unless you either take them off the tray or copy-paste somewhere. Cards you draw from these decks and items you take from bags will not disappear at all.
