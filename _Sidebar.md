@@ -1,6 +1,7 @@
 * [[Home]]
 * [[Getting started]]
 * [[Quickplay guide]]
+* [[Video tutorial]]
 * [[Full documentation]]
 * [[Feedback]]
 * [[How to contribute]]
