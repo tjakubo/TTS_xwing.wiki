@@ -1,4 +1,5 @@
 **Scripts, table layout, wiki** - dzikakulka aka tjakubo2  
+**Multiple models, cards and other assets made from scratch** - FabioOtto  
 **Major help, testing, guides, more** - WeavShow  
 **Table layout, major help** - Korean Templar  
 **Former scripting, design** - Flolania, Hera Vertigo aka jstek  
