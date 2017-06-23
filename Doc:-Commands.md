@@ -4,9 +4,11 @@ Commands are a design element in this table mod and the most basic way of intera
 
 **ENTERING COMMANDS:** To enter a command on a object right click it, click in the lowest box in context menu (that's object description box), delete everything if it is not empty, write your command code there (no apostrophes) and click somewhere on the table or empty space to close the context menu. Command will be performed. [Short image guide here](http://imgur.com/a/yYaHk).
 
-Almost all commands (few exceptions, listed at the end) are performed on ships (technically - objects of 'Figurine' type). Whitespace characters inserted after/before command are ignored. Don't insert spaces in the middle anywhere though.
+Almost all commands (few exceptions, explicitly mentioned) are performed on ships (technically - objects of 'Figurine' type). Whitespace characters inserted after/before command are ignored. Don't insert spaces in the middle anywhere though.
 
-## I. Movement commands (manuevers)
+## I. Movement commands (maneuvers)
+
+These will move your ship and resolve overlapping other ships automatically (as well as some side tasks like moving tokens). You will be notified if this move was fully or partially completed and what ship was overlapped if that was the case.
   
 | Command | Effect | Variables
 | --- | ---| --- |
@@ -29,7 +31,9 @@ Almost all commands (few exceptions, listed at the end) are performed on ships (
 **Technical note:**  
 Adding 's', 't', 'r' and 'b' on the end of the command should work with most moves (s <- turn 180deg at the end, t <- turn 90 deg inward at the end, r <- do the move in reverse, b <- forbid partial moves). You can use this to e.g. quickly resolve IG-88D ability, entering 'tr3s'/'te3s' instead of doing a turn and rotating model manually. Announcements handle weird moves like this. Adding more than one modifier ('br3ts') or one that doesn't make sense ('s3t') should not go through but if it will, outcome is undefined. Just undo it.
 
-## Movement commands (repositioning actions)
+## II. Movement commands (repositioning actions)
+
+These will move your ship, but refuse to complete if there was an unavoidable ship overlap. You will be notified of the command result. 
 
 | Command | Effect |
 | --- | --- |
@@ -47,8 +51,24 @@ Adding 's', 't', 'r' and 'b' on the end of the command should work with most mov
 | ##f | Perform a roll or side decloak sliding as far forward as possible | ## - any roll or side decloak command from above
 | ##b | Perform a roll or side decloak sliding as far back as possible | ## - any roll or side decloak command from above
 
+## III. Range measure spawn commands
 
-## III. Move history related commands
+These commands will spawn an appropriate "range ruler" model that allows you to measure whatever you need. Although listed as capitalized fore readability, character casing is ignored.
+
+| Command | What spawned ruler depicts |
+| --- | --- |
+| R | Range 1, 2, 3 rings (no arc lines) |
+| R1 | Range 1 ring (no arc lines) |
+| R2 | Range 2 ring (no arc lines) |
+| R3 | Range 3 ring (no arc lines) |
+| A | Primary firing arc and any auxiliary firing arcs (or turret range for primary turret) this ship has |
+| AP | Primary firing arc |
+| AS | Primary + side firing arcs |
+| AR | Primary + rear firing arcs |
+| AM | Primary + all directions of mobile arc |
+| AA | Every arc and line possible at once |
+
+## IV. Move history related commands
 Positions are saved every time your ship finishes a move (rests on the table after an automated movement) or when you use 'keep' command, see below.
 
 | Command | Effect |
@@ -61,7 +81,7 @@ Positions are saved every time your ship finishes a move (rests on the table aft
 **Technical notes:**  
 Move history is stored as a "list" that does not allow branching out. If you undo some moves and then perform another move, move history you undid through is thrown away and new position is saved at the end of history that was still there behind.
 
-## IV. Automated dial handling commands
+## V. Automated dial handling commands
 
 **Since the introduction of quick assign with a button near your hidden zone, these should not be used. Explanation provided cause they still are there if someone wants to go the low level road.**
 
@@ -72,9 +92,3 @@ sd <- Save the nearest dial layout to this ship. It is fit to work smoothly with
 rd <- Unassign and flip (so you can see which were unassigned) all dials assigned to this ship. Unassigned dials can be flipped back and reused.
 
 cd <- Creates a visualizaton of zone from which dials would be assigned if you used 'sd' command. Remnant from the past, with "smart" dial assignment using 'sd' there's pretty much no use for it anymore.
-
-## V. Other commands
-
-r <- ON A SHIP spawns a range ruler model. Adjusts to small/large based ships, includes aux arcs. Deletes the ruler if used again (this can also be done by clicking a button on it).
-
-r <- ON A BOMB TOKEN spawns range 1 ruler. This obviously only works on bombs that explode in a radius. Delete the ruler by clicking a button on it.
