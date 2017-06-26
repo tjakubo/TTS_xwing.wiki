@@ -5,8 +5,8 @@ Base sliding is how we're gonna call the degree of freedom you have after perfor
 **Regular sliding:**  
 Click the "Slide" button on your dial (click A if it's not shown yet) and slowly move your hand up and down. Your ship will slide appropriately. Clicking the button again or moving your hand too far ends the slide adjust.
 
-**Echo decloak sliding:**  
-Since there are two degrees of freedom to Echo's decloak, you can click "Slide" after a side decloak to slide as if moving maneuver template against the ship, THEN click "Slide" again to slide as if moving ship against the template.
+**Echo decloak & StarViper Mk.II roll sliding:**  
+Since there are two degrees of freedom on these moves slides, you can click "Slide" once to slide as if moving maneuver template against the ship, THEN click "Slide" again to slide as if moving ship against the template. Combining these two slides, you can get to any allowed position.
 
 
 ---
