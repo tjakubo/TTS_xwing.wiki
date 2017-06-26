@@ -13,7 +13,7 @@ This is the reccomended way to build lists. After trying it few times, it should
  * Fab's squadron generator/builder](http://x-wing.fabpsb.net): When viewing generated/build squad, click "Save" and then copy all the text from a box labelled "Tabletop Simulator" ([pic1](http://imgur.com/YYy81lN), [pic2](http://imgur.com/qjybH3c)).
 4. Switch to Text Tool (T icon on the left bar), click the white text and paste ([pic](http://imgur.com/nGcUras)).
 5. Switch back to the Hand tool (hand icon on left bar), verify if white text now represents your list ([pic](http://imgur.com/jbHetHE)).
-6. Click the 'Spawn it!' button if everything looks OK.
+6. Click the 'Spawn it!' button if everything looks OK, else go back to step 4.
 7. [sometimes] If you have pilots that share name between ships in your list, they will appear as cards with "Choose" button under each. Click "Choose" under the ones you want until there's no more choices ([pic](http://imgur.com/Xl54Pec)).  
 8. [sometimes] If your list contains an upgrade that shares name between different versions (Millenium Falcon titles, R2-D2 crew/mech etc), they are spawned as special multi-state cards. You have to right click it, select "Set State" and then select the version you want. You can then right click it and choose "Reset" to delete other states making current one permanent, like if it was a regular card.  
 9. Building should be finished! White text on the right should say "Success" at the end, report it to us for fixing othewrwise (see [[Feedback]]).
