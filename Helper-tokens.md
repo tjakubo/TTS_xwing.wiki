@@ -2,7 +2,13 @@ Helper tokens are little tokens that allow you to easily do some things (usually
 
 If a helper token works with a ship, you have to pick it up and drop near a ship model to select a ship for it. It will then offer an "Unassign" option if you wanted to change which ship it works with.
 
-### 1. Bomb drop token
+### 1. Cloak token
+
+_Spawned_: Never, can be taken at any time from the Cloak source on the table. Aside from indication that a ship is cloaked, it also serves the purpose of helping you decloak easily.
+
+_Usage_: Click 'Decloak' to spawn possible directions buttons. Clicking any of there will perform a decloak (you will be notified if there was no space to complete it), click 'Back' to cancel. After performing a decloak move, 'Undo' button will undo it, 'Delete' button will ditch the token and 'Slide' button will allow for [[Base sliding]] like a dial does. This token will adjust decloak options if assigned to "Echo" pilot.
+
+### 2. Bomb drop token
 
 _Spawned:_ Using Squad Builder ([[Doc: Squad Building]]), for each ship that has bomb upgrades. 
 
@@ -10,7 +16,7 @@ _Usage:_ Click 'Drop bomb', then button representing template you want to use. O
 
 Addendum: To add more template drop options to its selection, rite then in the token description separated by colons. **This will be done automatically for you after building the squad, you should only do it if you then changed upgrades/pilots.**
 
-### 2. StarViper Mk.II roll token
+### 3. StarViper Mk.II roll token
 
 _Spawned:_ Using Squad Builder ([[Doc: Squad Building]]), for each ship that has StarViper Mk.II upgrade and using Item Browser with each StarViper Mk.II title upgrade. 
 
