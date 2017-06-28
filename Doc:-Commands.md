@@ -115,3 +115,28 @@ sd <- Save the nearest dial layout to this ship. It is fit to work smoothly with
 rd <- Unassign and flip (so you can see which were unassigned) all dials assigned to this ship. Unassigned dials can be flipped back and reused.
 
 cd <- Creates a visualizaton of zone from which dials would be assigned if you used 'sd' command. Remnant from the past, with "smart" dial assignment using 'sd' there's pretty much no use for it anymore.
+
+## VII. Misc commands
+
+There are better ways than to use these directly, but you have the option to do so if you want.
+
+#### Underlying commands for StarViper Mk.II roll token (see [[Helper tokens]])
+
+| Command | Effect |
+| --- | --- |
+| vrrf | Perform a roll forward-right using 1 bank template |
+| vrrb | Perform a roll backward-right using 1 bank template |
+| vref OR vrlf | Perform a roll forward-left using 1 bank template |
+| vreb OR vrlb | Perform a roll backward-left using 1 bank template |
+
+#### Underlying commands for Cloak token when using "Echo" pilot (see [[Helper tokens]])
+
+| Command | Effect |
+| --- | --- |
+| chrf | Perform a side decloak forward-right using 2 bank template |
+| chrb | Perform a side decloak backward-right using 2 bank template |
+| chef OR chlf | Perform a side decloak forward-left using 2 bank template |
+| cheb OR chlb | Perform a side decloak backward-left using 2 bank template |
+| chsr | Perform a forward decloak right using 2 bank template |
+| chse OR chsl | Perform a forward decloak left using 2 bank template |
+
