@@ -14,4 +14,4 @@ Addendum: To add more template drop options to its selection, rite then in the t
 
 _Spawned:_ Using Squad Builder ([[Doc: Squad Building]]), for each ship that has StarViper Mk.II upgrade and using Item Browser with each StarViper Mk.II title upgrade. 
 
-_Usage:_ Click 'Roll', then button representing roll direction you want. After you complete the roll, you can use the 'Slide' button to do [[Base sliding]] like you would with a dial. Click 'Undo' to undo the move.
+_Usage:_ Click 'Roll', then button representing roll direction you want. After you complete the roll, you can use the 'Slide' button to do [[Base sliding]] like you would with a dial. Click 'Undo' to undo the move. Remember there are two slides available (two directions to slide in, just click 'Slide' again after sliding once)!
