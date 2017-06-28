@@ -68,7 +68,30 @@ These commands will spawn an appropriate "range ruler" model that allows you to 
 | AM | Primary + all directions of mobile arc |
 | AA | Every arc and line possible at once |
 
-## IV. Move history related commands
+## IV. Assisted bomb drops commands
+
+These commands will let you create "bomb drops" that snap bomb tokens in correct position after you drop them near. So you'd want to execute one of the commands below, grab a bomb token and drop it wherever near the destination position. Click 'OK' over the spawned template to finish.  
+You can perform these easily using 'Bomb drop token', see [[Helper tokens]].
+
+#### Dropping a bomb using rear guides:
+
+| Command | Effect | Variables
+| --- | ---| --- |
+|b:s#     | Drop using straight template | # - template speed (1-5 inclusive)  
+|b:br# | Drop using bank right template | # - template speed (1-3 inclusive)  
+|b:bl# OR b:be# | Drop using bank left template | # - template speed (1-3 inclusive)  
+|b:tr# | Drop using turn right template | # - template speed (1-3 inclusive)  
+|b:tl# OR b:te# | Drop using turnleft template | # - template speed (1-3 inclusive)  
+
+
+#### Dropping a bomb using front guides:
+
+| Command | Effect | Variables
+| --- | --- | --- |
+|###r | Drop using front guides | ### - any command for rear guides drop (previous table)
+
+## V. Move history related commands
+
 Positions are saved every time your ship finishes a move (rests on the table after an automated movement) or when you use 'keep' command, see below.
 
 | Command | Effect |
@@ -81,7 +104,7 @@ Positions are saved every time your ship finishes a move (rests on the table aft
 **Technical notes:**  
 Move history is stored as a "list" that does not allow branching out. If you undo some moves and then perform another move, move history you undid through is thrown away and new position is saved at the end of history that was still there behind.
 
-## V. Automated dial handling commands
+## VI. Automated dial handling commands
 
 **Since the introduction of quick assign with a button near your hidden zone, these should not be used. Explanation provided cause they still are there if someone wants to go the low level road.**
 
