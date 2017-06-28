@@ -66,9 +66,10 @@ Pick up the Arc Indicator spawned with mobile-arc-equipped ship, rotate it and d
  * _From ship, command:_ Use the 'r' command, see [[Doc: Commands]]. Press button on it or do this again to remove it.
  * _From ship, automated, on dial:_ Press the R button, press A button if it is not yet visible. Press button on it or do this again to remove it.
  * _From bomb token, automated:_ Use the 'r' command on the bomb, see [[Doc: Commands]]. Press button on it to remove it. This ruler is not perfrct (thick edges), you might want to make a "it's in if it clips" or "it's in if base sticks out on the inside" call beforehand.
- * _Manual, precise:_ Just use the range ruler. See [[Manual movement tips]] for tips on how to precisely handle things which also applies to a ruler.
+ * _Manual, precise:_ Just use the range ruler. See [[Manual positioning tips]] for tips on how to precisely handle things which also applies to a ruler.
  * _Manual, rough:_ Hold TAB while moving your mouse. Half of the universe thinks 3.6 units is equivalent to range 1, the other half thinks it's 3.7 and is wrong.
 
 ### Bomb deployment
- * Grab a bomb token. They are all in one object, switch between shapes (bomb types) using keyboard numbers on mouseover.
- * Place it using appropriate template. See [[Manual movement tips]] for placement help.
+ * _Assisted, using bomb token:_ See "Bomb drop token" at [[Helper tokens]] page.
+ * _Assisted, using commands:_ Enter a command to spawn a template, grab a bomb token and drop it near destination position. Once it is snapped, click 'OK' over the template to finish. See available commands at [[Assisted bomb drop commands|https://github.com/tjakubo2/TTS_xwing/wiki/Doc:-Commands#iv-assisted-bomb-drops-commands]]
+ * _Manual:_ Grab an appropriate template and bomb token and align it. See [[Manual positioning tips]] for tips on how to precisely handle things.
