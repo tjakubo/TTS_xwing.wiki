@@ -10,7 +10,7 @@ _Usage_: Click 'Decloak' to spawn possible directions buttons. Clicking any of t
 
 ### 2. Bomb drop token
 
-_Spawned:_ Using Squad Builder ([[Doc: Squad Building]]), for each ship that has bomb upgrades. 
+_Spawned:_ Using Squad Builder ([[Doc: Squad Building]]), for each ship that has bomb upgrades. You can also grab a universal one at any time from an infinite source on the table (near mob token sources).
 
 _Usage:_ Click 'Drop bomb', then button representing template you want to use. Options with 'r' at the end represent dropping using front guides of the ship. Then grab a bomb token you want to use and drop it near where it would land, it will snap to correct position. Click 'OK' over the template to finish.
 
