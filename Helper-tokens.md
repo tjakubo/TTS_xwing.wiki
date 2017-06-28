@@ -12,10 +12,6 @@ Addendum: To add more template drop options to its selection, rite then in the t
 
 ### 2. StarViper Mk.II roll token
 
-TBA
+_Spawned:_ Using Squad Builder ([[Doc: Squad Building]]), for each ship that has StarViper Mk.II upgrade and using Item Browser with each StarViper Mk.II title upgrade. 
 
-_Spawned:_ Using Squad Builder ([[Doc: Squad Building]]), for each ship that has bomb upgrades. 
-
-_Usage:_ Click 'Drop bomb', then button representing template you want to use. Options with 'r' at the end represent dropping using front guides of the ship. Then grab a bomb token you want to use and drop it near where it would land, it will snap to correct position. Click 'OK' over the template to finish.
-
-Addendum: To add more template drop options to its selection, rite then in the token description separated by colons. **This will be done automatically for you after building the squad, you should only do it if you then changed upgrades/pilots.**
+_Usage:_ Click 'Roll', then button representing roll direction you want. After you complete the roll, you can use the 'Slide' button to do [[Base sliding]] like you would with a dial. Click 'Undo' to undo the move.
