@@ -2,6 +2,8 @@ Base sliding feature allows you to use a dial or decloak token to adjust "base s
 
 Base sliding is how we're gonna call the degree of freedom you have after performing moves listed above. You DON'T have to unlock and move your ship manually.  
 
+During a slide, if you slide onto an obstacle it will highlight red and if you try to slide into another ship it will just stay out.
+
 **Regular sliding:**  
 Click the "Slide" button on your dial (click A if it's not shown yet) and slowly move your hand up and down. Your ship will slide appropriately. Clicking the button again or moving your hand too far ends the slide adjust.
 
