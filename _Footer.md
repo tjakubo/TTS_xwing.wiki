@@ -1,1 +1,1 @@
-Let us know what can be improved - [[Feedback]]. Have fun!
+Let me know what can be improved - [[Feedback]]. Have fun!
