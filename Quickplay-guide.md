@@ -81,13 +81,15 @@ In standard play, ships activate by pilot skill ascending. The usual way of acti
  * **Undoing move actions** - press Q on the dial.
  * **Assigning stress** - press S on the dial or draw a stress token from middle of the table and drop it next to your ship.  
  * **Shedding stress** - Press - on the dial to remove one stress token from your ship or just manually take it off.
+ * **Checking if move was clear** - press T on the dial to toggle movement template for this manuever. 
+ * **Checking range** - press A, then 1/2/3 buttons to bring up appropriate range ring.
 
 Once you're done with the actions, press Delete on the dial and proceed to another ship. For more on actions, see [[Performing actions]] page.
 
 **NOTE:** This is all free-form. You can do (use the dial to do) actions before moving, skip them completely, whetever you need. The A button on dial expands and collapses additional shorthands if what you want is not yet visible.
 
 ### 3. Combat phase
-When activating ship in combat, simply perform the 'r' command on it to bring up range ruler, measure range and proceed with attacking ([pic](http://imgur.com/V70WiZT)). That part is not automated at all - you simply communicate, draw dice, roll em, signal your opponent what you do and so on. 
+When activating ship in combat, simply perform the 'a' command on it to bring up firing arc, measure range and proceed with attacking ([pic](http://imgur.com/V70WiZT)). That part is not automated at all - you simply communicate, draw dice, roll em, signal your opponent what you do and so on. 
 
 Your damage decks are shuffled automatically when the table is loaded. If you want a replacement deck, you can always draw a new one from the damage deck bag on the middle. Newly drawn decks are shuffled too. Manual shuffle is done by clicking R on the deck.
 
