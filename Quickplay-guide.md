@@ -36,15 +36,15 @@ LIST 1 (do not select this line):
 LIST 2 (do not select this line):  
 ```Epsilon Squadron Pilot (15) “Epsilon Leader” (19) “Zeta Leader” (20)```  
 4. Go back to the game, click Initialize button near the big bag.  
-5. Right click the Spawn Me note that appeared, click inside the **lowest** textbox in the context menu (last element of it, empty by default, dim "Description" text inside), paste the copied text there ([pic](http://imgur.com/fXYfXtD)).  
-6. Click somewhere on the table or empty space to close the context menu.
-7. See if everything you have copied and pasted appeared under the Spawn Me title on the note.  
+5. Switch to Text Tool (T icon on the left bar), click the white text and paste ([pic](http://imgur.com/nGcUras)).
+6. Switch back to the Hand tool (hand icon on left bar), verify if white text now represents your list ([pic](http://imgur.com/jbHetHE)).
+7. See if everything you have copied and pasted appeared on the visible text.  
 8. If it looks OK, click Spawn Me button.  
 9. Things should spawn, let them load ([pic](http://imgur.com/csjXYwH)).  
-10. The Spawn Me note should change its title to **SUCCESS**. No red text errors or notes highlighted red should appear. If this is not the case, something went wrong, reload, try again, contact us if this persists ([pic](http://imgur.com/vcfrbxD)).
+10. If something gons, the text should change to indicate the issue (instead of spawning your list). Please try going through steps 4-8 again and send [[Feedback]] if the issue persists.  
 11. Select (hold click, drag) all the things that appeared and are sitting on the inset part of the tray.
 12. Click and hold on any selected thing until everything lifts up, then drag it somewhere on your half of the playing table (near hidden zone of your color).  
-13. You can click "None" on the side tray to get rid of unnecessary things and make it available for use to others. Also right click and click Delete on the "Spawn Me" note. 
+13. You can click "None" on the side tray to get rid of unnecessary things and make it available for use to others.  
 14. Start laying out the pieces you got on your play area. ([This pic](http://imgur.com/3M372Ap)) shows an example of a convenient layout. Keep in mind that bags and decks (stacked cards) need to be clicked and held until they lift to move them. If you accidentally pull something out of the bag, you can safely select it and then hit delete key to remove it. If you pull from a card deck, drag and drop the card on top if it to put it back there.  
 15. If you're satisfied, you can either repeat the process to have an "opposing" squad in front of you that you'll simulate a battle against, or just leave it there and play versus an imaginary opponent or fight between your ships.  
 16. [optional, if you're experienced with X-Wing TMG] If you want to grab some obstacles for use later, you can draw them from the three locked obstacle-shaped bags on the edge of the table. Just click and quickly drag away to grab one, then you can click numbers on your keyboard while mousing over the obstacle to switch between its shapes. Don't shake it around too much while moving it, it randomizes the shape (which you can change any time). Later, after placing an obstacle on the play area, click 'L' key while mousing over it to lock it.    
