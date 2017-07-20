@@ -21,8 +21,9 @@ If there's a way to mitigate an issue, it will be listed here too.
    * ~~Another visual bug going on with infinite bags. Their "inside preview" feature is completely broken with bags we use for dials. Harmless and pretty much zero impact on comfort though. Rejoin can change their position if you REALLY hate them.~~
    * (fixed in TTS v9.2)
 
- * **My loading is stuck!**
-   * Leave, re-join. If it happens often, may be connection issues. If it happens to others too, send [[Feedback]].
+ * ~~**My loading is stuck!**~~
+   * ~~Leave, re-join. If it happens often, may be connection issues. If it happens to others too, send [[Feedback]].~~
+   * (seems fixed somewhere along the way, rejoin if neccesary)
 
 ## II. Table (this mod) issues
 
