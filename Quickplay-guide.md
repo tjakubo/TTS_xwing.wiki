@@ -4,10 +4,8 @@ If you prefer, there's a [[Video tutorial]] that does roughly the same.
 
 # The Guide:
 
-PREAMBLE: **DO NOT USE REWIND BUTTON IN TTS IF YOU PLAY X-WING**  
-This is the arrow in top left, or what happens if you click Ctrl+Z by default.  
-Just don't, EVER. There are other mechanisms to undo bad things, see the [[Undoing things]] page. Built-in rewind will break things semi-randomly and pretty much invalidate any bug report. Sorry, there's just too much to handle if we wanted to keep things sane and working through rewinds.
-See [[TTS configuration and you]] for settings help (useful stuff, really).
+See the [[Undoing things]] page first. Really, even if you won't accidentally mess up anything at first, this info will be super useful later - even if you're careful, you'll be able to show others how to recover quickly.  
+See [[TTS configuration and you]] for settings help (useful stuff).
 
 [This image album](http://imgur.com/a/j5a9s) contains pics that will be linked ahead (it may be easier to scroll through it rather than click each).
 
