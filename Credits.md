@@ -1,6 +1,6 @@
 **Scripts, table layout, wiki** - dzikakulka aka tjakubo2  
 **Multiple models, cards and other assets made from scratch** - FabioOtto  
-**Help, testing, Discord server** - Monkeys_Inc
+**Help, testing, Discord server** - Monkeys_Inc  
 **Major help, testing, guides, more** - WeavShow  
 **Table layout, major help** - Korean Templar  
 **Former scripting, design** - Flolania, Hera Vertigo aka jstek  
