@@ -59,6 +59,9 @@ Slam is, by definition, a regular move you perform.
 ### Coordinate
 Really?
 
+### Reinforce
+Grab a reinforce token and drop it near your ship. If you want the other part (aft/fore) reinforced, flip it - it will be properly named automatically.
+
 ### Rotate arc
 Pick up the Arc Indicator spawned with mobile-arc-equipped ship, rotate it and drop back on it. Arc Indicator will automatically snap to the closest 90 degree position.
 
