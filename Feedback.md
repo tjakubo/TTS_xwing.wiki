@@ -8,7 +8,7 @@ Screens, savegame attachments and any additional info is golden at that point.
 A kitten dies every time you post a bug report on Steam forums. Two if that was in comments section. 
 
 ### MINOR ISSUES
-If there's something like an old version of card included (before errata or something), typos in text or maybe a wrong pilot skill on a ship texture, you can either post that as a bug report or just tell us about in on the [[Slack group]] for example. 
+If there's something like an old version of card included (before errata or something), typos in text or maybe a wrong pilot skill on a ship texture, you can either post that as a bug report or just tell us about in on the [[Discord Server]] for example. 
 Getting us something like a corrected card version in TTS while at it revives kittens killed during inevitable Steam forums bug reports. 
 
 ### FEEDBACK (positive/negative/other impressions)
