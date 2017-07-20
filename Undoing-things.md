@@ -9,7 +9,7 @@ If you go too far back using 'q'/'undo', 'z'/'redo' does what you think it does.
 Use the [[Item Browser (Doc: Squad Building)|https://github.com/tjakubo2/TTS_xwing_wikiTest/wiki/Doc-Squad-Building#item-browser-option]] to search and spawn the item you lost.
 
 ### I've deleted one of the assigned dials!
-While assigning single dials is possible, it's not practical. The fastest way to do this is to straight up delete all the dials you still have, unlocking your ships and moving them in the zone, clicking Assign Dials again to reassign everything. Then perform a 'q'/'undo' command on each to get it back to the spot it was taken from.
+It should be restored automatically with a message printed to chat.
 
 ### I've deleted a ship!
 This is the most work-intensive case. Make sure your ships aren't unlocked the next time and don't delete them when they are destroyed - just drag it off the playmat.  
