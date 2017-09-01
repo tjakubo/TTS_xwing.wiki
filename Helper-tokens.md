@@ -12,9 +12,10 @@ _Usage_: Click 'Decloak' to spawn possible directions buttons. Clicking any of t
 
 _Spawned:_ Using Squad Builder ([[Doc: Squad Building]]), for each ship that has bomb upgrades. You can also grab a universal one at any time from an infinite source on the table (near bomb token sources).
 
-_Usage:_ Click 'Drop bomb', then button representing template you want to use. Options with 'r' at the end represent dropping using front guides of the ship. Then grab a bomb token you want to use and drop it near where it would land, it will snap to correct position. Click 'OK' over the template to finish.
+_Usage:_ Click 'Drop bomb', then button representing template you want to use. Options with 'r' at the end represent dropping using front guides of the ship.
+Head to the middle of the table and grab a bomb token you want to use (next to the "Bomb drop tokens" source). Click numbers on mouseover to change its type to desired and drop it near where it would be dropped. It will snap to correct position and remove the template.
 
-Addendum: To add more template drop options to its selection, rite then in the token description separated by colons. **This will be done automatically for you after building the squad, you should only do it if you then changed upgrades/pilots.**
+Addendum: To add more template drop options to its selection, write them in the token description separated by colons. **This will be done automatically for you after building the squad, you should only do it if you then changed upgrades/pilots.**
 
 ### 3. StarViper Mk.II roll token
 
